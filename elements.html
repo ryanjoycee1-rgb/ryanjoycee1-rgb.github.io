@@ -44,14 +44,112 @@
 					<section id="wrapper">
 						<header>
 							<div class="inner">
-								<h2>Elements</h2>
-								<p>Phasellus non pulvinar erat. Fusce tincidunt nisl eget ipsum.</p>
+								<h2>Air Hockey</h2>
+								<p>Pygame Air Hockey : A fast-paced, 2D Air Hockey arcade game built from scratch using Python and Pygame. I took inspiration from the classic arcade game 'Air hockey' and the single player game 'Bounce' that used to be played in old phones by bouncing a ball on a platform. Features smooth paddle controls, custom AI movement, and real-time particle collision visual effects.</p>
 							</div>
 						</header>
 
 						<!-- Content -->
 							<div class="wrapper">
 								<div class="inner">
+
+									<!-- README: Game Concept -->
+									<section>
+										<h3 class="major">Game Concept</h3>
+										<p>Two paddles compete on a court. The player controls the left paddle using key bindings, while an AI controls the right paddle. The main objective is to hit the ball past your opponent to score.</p>
+										<ul>
+											<li><strong>Winning Condition:</strong> First to reach 5 points wins the game.</li>
+											<li><strong>Physics &amp; Angles:</strong> Striking the ball at different points on the paddle alters its bounce angle and horizontal velocity.</li>
+										</ul>
+									</section>
+
+									<!-- README: How to Run -->
+									<section>
+										<h3 class="major">How to Run the Game</h3>
+										<p>Make sure you have Python and Pygame installed on your system.</p>
+										<h4>Install Pygame (if not already installed)</h4>
+										<pre><code>pip install pygame</code></pre>
+										<h4>Run the Game</h4>
+										<p>Execute the main script via terminal or IDE:</p>
+										<pre><code>python main.py</code></pre>
+									</section>
+
+									<!-- README: Controls -->
+									<section>
+										<h3 class="major">Controls</h3>
+										<div class="table-wrapper">
+											<table>
+												<thead>
+													<tr>
+														<th>Key</th>
+														<th>Action</th>
+													</tr>
+												</thead>
+												<tbody>
+													<tr>
+														<td><code>W</code></td>
+														<td>Move Paddle Up</td>
+													</tr>
+													<tr>
+														<td><code>S</code></td>
+														<td>Move Paddle Down</td>
+													</tr>
+													<tr>
+														<td><code>R</code></td>
+														<td>Restart Game (available on Game Over screen)</td>
+													</tr>
+												</tbody>
+											</table>
+										</div>
+									</section>
+
+									<!-- README: Key Features & Class Structure -->
+									<section>
+										<h3 class="major">Key Features &amp; Class Structure</h3>
+										<div class="table-wrapper">
+											<table class="alt">
+												<thead>
+													<tr>
+														<th>Class</th>
+														<th>Description</th>
+													</tr>
+												</thead>
+												<tbody>
+													<tr>
+														<td><code>Paddle</code></td>
+														<td>Base paddle class for movement &amp; rendering. Handles position boundary clipping (<code>rect.top</code>/<code>rect.bottom</code>) so paddles never leave the court screen.</td>
+													</tr>
+													<tr>
+														<td><code>AIpaddle</code></td>
+														<td>Inherits from <code>Paddle</code>. Automatically calculates target trajectory using vertical distance checks to track and intercept the active ball.</td>
+													</tr>
+													<tr>
+														<td><code>Ball</code></td>
+														<td>Core projectile physics engine. Manages velocity, wall bounces, paddle deflection angles based on impact points, and out-of-bounds score checks.</td>
+													</tr>
+													<tr>
+														<td><code>TrailEffect</code></td>
+														<td>Custom particle visual node. Lightweight particle entity that shrinks, fades, and self-terminates across a designated lifetime frame queue.</td>
+													</tr>
+													<tr>
+														<td><code>AirHockey</code></td>
+														<td>Central game loop &amp; engine state. Orchestrates event listeners, particle spawning, score tracking, win screen rendering, and frame rate locking (60 FPS).</td>
+													</tr>
+												</tbody>
+											</table>
+										</div>
+									</section>
+
+									<!-- README: Additional Features -->
+									<section>
+										<h3 class="major">Additional Features</h3>
+										<h4>Impact Particle Effect</h4>
+										<p>For slight effects, I created a class such that random particle bursts spawn as soon as the ball and paddle hit, the ball bounces, and goal breaches using the <code>spawn_particles()</code> engine utility.</p>
+										<h4>Score Explosions</h4>
+										<p>Triggering a score barrier break unleashes an intensified particle burst (<code>count=35</code>) at the goal boundary.</p>
+										<h4>AIPaddle Class</h4>
+										<p>Combining both the air hockey game and the bounce game, I tried to create a singleplayer game by implementing code that lets you play against another opponent. I tried to create code that would let you play against a computer instead of just bouncing the ball against a wall to make the game more entertaining. For doing this I had to create conditions to the class where the paddle tracks ball movement by tracking its individual horizontal/vertical velocity through the use of pixels. Moreover, I also had to create the 'Bounce' mechanism using logics of paddle and ball overlap, and then reversing velocity of the ball to create that bounce effect.</p>
+									</section>
 
 									<section>
 										<h3 class="major">Text</h3>
