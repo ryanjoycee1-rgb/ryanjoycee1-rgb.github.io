@@ -53,7 +53,10 @@
 
 						<p>The Tkinter HMI provides Start, Stop, and Reset controls and displays the current stage, production counts, defect log, machine state, and fault message. Docker Compose runs InfluxDB and Grafana; the HMI sends production metrics to InfluxDB, and Grafana displays the shipped and rejected counts and machine state.</p>
 
-						<p>Git and GitHub track the source history through commits and feature branches, while Docker Compose makes the database and dashboard services repeatable. ChatGPT assisted with code drafting and debugging; the generated changes were checked and corrected during integration. Use the links below to review the code and setup instructions.</p>
+						<h3 class="major">Version control and collaboration</h3>
+						<p>The production line code and this portfolio are maintained in separate GitHub repositories. Changes are developed on feature branches and saved as commits, so each update has a traceable history while the main branch remains stable. A pull request compares the branch with main and provides a place to review the changes before merging them.</p>
+
+						<p>Docker Compose keeps the InfluxDB and Grafana services defined consistently for setup. ChatGPT assisted with code drafting and debugging; the generated changes were checked and corrected during integration. Use the links below to review the source code and run instructions.</p>
 
 						<h3 class="major">HMI and dashboard screenshots</h3>
 						<p>The simulated process assembles each marker in sequence: a body receives an ink cartridge, tip or nib, and cap before final inspection. Markers that pass inspection are packed and counted as shipped; markers with a detected defect are rejected and recorded with the station and defect reason. The HMI operates and tracks the line, while Grafana displays production data sent to InfluxDB.</p>
