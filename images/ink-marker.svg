@@ -26,6 +26,11 @@
       <stop offset="0.5" stop-color="#c3d5e0" />
       <stop offset="1" stop-color="#71899a" />
     </linearGradient>
+    <linearGradient id="felt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#465362" />
+      <stop offset="0.42" stop-color="#202a36" />
+      <stop offset="1" stop-color="#080e16" />
+    </linearGradient>
     <linearGradient id="label" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#ffffff" />
       <stop offset="1" stop-color="#dcecf2" />
@@ -55,13 +60,19 @@
     <path d="M199 331 V419" stroke="#567d90" stroke-width="3" />
     <path d="M548 303 V447" stroke="#064a76" stroke-opacity="0.7" stroke-width="4" />
 
-    <!-- Felt tip and tapered nose -->
-    <path d="M190 333 L139 350 Q123 356 123 375 V405 Q123 424 139 430 L190 447 Z"
-          fill="url(#nose)" stroke="#edfaff" stroke-opacity="0.85" stroke-width="3" />
-    <path d="M139 356 L95 375 L139 405 Z" fill="#19283a" stroke="#9db7c7" stroke-width="3" />
-    <path d="M134 359 L107 371 M134 402 L107 409" stroke="#eef9ff" stroke-opacity="0.5" stroke-width="3" />
-    <path d="M99 375 L77 381 Q69 384 69 390 Q69 396 77 399 L99 405 Z" fill="#101827" stroke="#6e8a9b" stroke-width="2" />
-    <path d="M75 390 L98 390" stroke="#d7effb" stroke-opacity="0.55" stroke-width="2" />
+    <!-- Tapered nose, retaining collar, and exposed felt nib -->
+    <path d="M190 333 L151 349 Q140 354 140 371 V409 Q140 426 151 431 L190 447 Z"
+          fill="url(#nose)" stroke="#dceaf0" stroke-width="3" />
+    <path d="M153 350 V430" stroke="#526a7a" stroke-width="4" />
+    <path d="M159 352 V428" stroke="#f7fcff" stroke-opacity="0.6" stroke-width="3" />
+    <path d="M147 359 V421" stroke="#748b9a" stroke-opacity="0.7" stroke-width="2" />
+
+    <!-- A dark, tapered porous felt point with an angled writing face -->
+    <path d="M153 356 Q124 365 98 376 L68 384 Q54 388 54 394 Q54 400 68 403 Q112 414 153 424 Z"
+          fill="url(#felt)" stroke="#101821" stroke-width="3" />
+    <path d="M145 362 Q117 371 91 382" fill="none" stroke="#a8b7c1" stroke-opacity="0.42" stroke-width="3" stroke-linecap="round" />
+    <path d="M54 389 Q55 386 59 387 L72 393 L63 401 Q57 400 54 397 Z" fill="#8293a0" stroke="#d4e0e6" stroke-width="2" />
+    <path d="M57 390 L66 394" stroke="#f2f7fa" stroke-opacity="0.72" stroke-width="2" />
 
     <!-- Rear end and cap clip -->
     <path d="M550 301 H620 Q652 301 652 333 V417 Q652 449 620 449 H550 Z"
