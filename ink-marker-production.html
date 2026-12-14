@@ -1,0 +1,105 @@
+<!DOCTYPE HTML>
+<!--
+	Solid State by HTML5 UP
+	html5up.net | @ajlkn
+	Adapted for the Ink Marker Production Line project.
+	Original template licensed under CC BY 3.0: https://creativecommons.org/licenses/by/3.0/
+-->
+<html lang="en">
+	<head>
+		<title>Ink Marker Production Line | Ryan Joycee</title>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<meta name="description" content="A Python simulation of an ink marker production line with an HMI, InfluxDB telemetry, and a Grafana dashboard." />
+		<link rel="stylesheet" href="assets/css/main.css" />
+		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+	</head>
+	<body class="is-preload">
+		<div id="page-wrapper">
+			<header id="header">
+				<h1><a href="index.html">Project Portfolio</a></h1>
+				<nav><a href="#menu">Menu</a></nav>
+			</header>
+
+			<nav id="menu">
+				<div class="inner">
+					<h2>Menu</h2>
+					<ul class="links">
+						<li><a href="index.html">Home</a></li>
+						<li><a href="ink-marker-production.html">Ink Marker Project</a></li>
+						<li><a href="extra-projects.html">Homeworks / Extra Projects</a></li>
+						<li><a href="https://github.com/ryanjoycee1-rgb/InkMarker_Production_Line_Ryan-Joycee_AP">Source Repository</a></li>
+					</ul>
+					<a href="#" class="close">Close</a>
+				</div>
+			</nav>
+
+			<section id="wrapper">
+				<header>
+					<div class="inner">
+						<h2>Ink Marker Production Line</h2>
+					</div>
+				</header>
+
+				<div class="wrapper">
+					<div class="inner">
+						<span class="image main">
+							<img src="images/ink-marker-process.svg" alt="Production flow from marker body, ink cartridge, tip, and cap through final inspection; good markers ship and defective markers are rejected." />
+						</span>
+
+						<h3 class="major">Project overview</h3>
+						<p>This project simulates a line assembling ink markers from four components: the body, ink cartridge, tip or nib, and cap. After final inspection, markers without detected defects are packed and counted as shipped; defective markers are rejected.</p>
+
+						<p>The Python backend assigns each marker a serial number and records defects with a station and reason, such as a cracked body, leaking cartridge, blocked or misaligned tip, or out-of-tolerance cap. The default defect probability is approximately 5.3042% at each component stage and 3% at final inspection. Assuming the stage checks are independent, this gives each marker a 22% chance of at least one defect; actual totals vary between runs.</p>
+
+						<p>The Tkinter HMI provides Start, Stop, and Reset controls and displays the current stage, production counts, defect log, machine state, and fault message. Docker Compose runs InfluxDB and Grafana; the HMI sends production metrics to InfluxDB, and Grafana displays the shipped and rejected counts and machine state.</p>
+
+						<h3 class="major">Version control and collaboration</h3>
+						<p>The production line code and this portfolio are maintained in separate GitHub repositories. Changes are developed on feature branches and saved as commits, so each update has a traceable history while the main branch remains stable. A pull request compares the branch with main and provides a place to review the changes before merging them.</p>
+
+						<p>Docker Compose keeps the InfluxDB and Grafana services defined consistently for setup. ChatGPT assisted with code drafting and debugging; the generated changes were checked and corrected during integration. Use the links below to review the source code and run instructions.</p>
+
+						<h3 class="major">HMI and dashboard screenshots</h3>
+						<p>The simulated process assembles each marker in sequence: a body receives an ink cartridge, tip or nib, and cap before final inspection. Markers that pass inspection are packed and counted as shipped; markers with a detected defect are rejected and recorded with the station and defect reason. The HMI operates and tracks the line, while Grafana displays production data sent to InfluxDB.</p>
+						<figure class="image main">
+							<img src="images/InkmarkerHMI.png" alt="Ink marker production HMI showing start, stop, and reset controls, station flow, machine status, and production counts." />
+						</figure>
+						<p><strong>Production line HMI:</strong> The operator can start, stop, or reset the simulation and follow the marker through the body, cartridge, tip, cap, inspection, and packing stages. This run snapshot shows 37 inspected markers: 29 shipped and 8 rejected, along with the machine state and defect log.</p>
+
+						<figure class="image main">
+							<img src="images/Grafana1.png" alt="Grafana marker production dashboard showing the shipped and rejected trend, markers inspected, and markers shipped." />
+						</figure>
+						<p><strong>Production totals:</strong> Grafana reads the line’s InfluxDB metrics and plots shipped and rejected markers over time. The dashboard also summarizes inspected and shipped totals, making it possible to compare accepted production with rejects during a run.</p>
+
+						<figure class="image main">
+							<img src="images/Grafana3.png" alt="Grafana marker production dashboard showing the rejected total and machine state." />
+						</figure>
+						<p><strong>Rejects and machine state:</strong> This view focuses on the rejected count and whether the line is running or stopped. Together with the HMI and production trend, it shows how the system tracks markers from assembly and inspection through the final shipped or rejected totals.</p>
+
+						<ul class="actions">
+							<li><a class="button" href="https://github.com/ryanjoycee1-rgb/InkMarker_Production_Line_Ryan-Joycee_AP">Source repository</a></li>
+							<li><a class="button" href="https://github.com/ryanjoycee1-rgb/InkMarker_Production_Line_Ryan-Joycee_AP#readme">Run instructions</a></li>
+						</ul>
+					</div>
+				</div>
+			</section>
+
+			<section id="footer">
+				<div class="inner">
+					<ul class="copyright">
+						<li>&copy; Ryan Joycee</li>
+						<li>Design adapted from <a href="https://html5up.net/solid-state">Solid State by HTML5 UP</a></li>
+						<li><a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a></li>
+					</ul>
+				</div>
+			</section>
+		</div>
+
+		<script src="assets/js/jquery.min.js"></script>
+		<script src="assets/js/jquery.scrollex.min.js"></script>
+		<script src="assets/js/browser.min.js"></script>
+		<script src="assets/js/breakpoints.min.js"></script>
+		<script src="assets/js/util.js"></script>
+		<script src="assets/js/main.js"></script>
+	</body>
+</html>

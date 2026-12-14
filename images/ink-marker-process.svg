@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" role="img" aria-labelledby="title description">
+  <title id="title">Ink marker production flow</title>
+  <desc id="description">Marker body, ink cartridge, tip, and cap move to final inspection. Accepted markers are packed and shipped; defective markers are rejected.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 z" fill="#38bdf8" />
+    </marker>
+    <marker id="reject-arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 z" fill="#fb7185" />
+    </marker>
+    <style>
+      .box { fill: #1f2937; stroke: #38bdf8; stroke-width: 3; }
+      .stage { fill: #f8fafc; font: 600 18px Arial, sans-serif; text-anchor: middle; }
+      .caption { fill: #cbd5e1; font: 16px Arial, sans-serif; text-anchor: middle; }
+      .flow { fill: none; stroke: #38bdf8; stroke-width: 4; marker-end: url(#arrow); }
+      .reject-box { fill: #2b1d24; stroke: #fb7185; stroke-width: 3; }
+      .reject-text { fill: #fecdd3; font: 600 17px Arial, sans-serif; text-anchor: middle; }
+    </style>
+  </defs>
+  <rect width="1200" height="360" rx="18" fill="#111827" />
+  <path class="flow" d="M190 135 H214" />
+  <path class="flow" d="M380 135 H404" />
+  <path class="flow" d="M570 135 H594" />
+  <path class="flow" d="M760 135 H784" />
+  <path class="flow" d="M950 135 H974" />
+  <path class="flow" d="M870 190 V245" style="stroke:#fb7185;marker-end:url(#reject-arrow)" />
+  <g>
+    <rect class="box" x="30" y="80" width="160" height="110" rx="12" />
+    <text class="stage" x="110" y="128">Marker body</text>
+    <text class="caption" x="110" y="157">Station 1</text>
+  </g>
+  <g>
+    <rect class="box" x="220" y="80" width="160" height="110" rx="12" />
+    <text class="stage" x="300" y="128">Ink cartridge</text>
+    <text class="caption" x="300" y="157">Station 2</text>
+  </g>
+  <g>
+    <rect class="box" x="410" y="80" width="160" height="110" rx="12" />
+    <text class="stage" x="490" y="128">Tip / nib</text>
+    <text class="caption" x="490" y="157">Station 3</text>
+  </g>
+  <g>
+    <rect class="box" x="600" y="80" width="160" height="110" rx="12" />
+    <text class="stage" x="680" y="128">Cap</text>
+    <text class="caption" x="680" y="157">Station 4</text>
+  </g>
+  <g>
+    <rect class="box" x="790" y="80" width="160" height="110" rx="12" />
+    <text class="stage" x="870" y="128">Final inspection</text>
+    <text class="caption" x="870" y="157">Quality check</text>
+  </g>
+  <g>
+    <rect class="box" x="980" y="80" width="160" height="110" rx="12" />
+    <text class="stage" x="1060" y="128">Pack &amp; ship</text>
+    <text class="caption" x="1060" y="157">Accepted markers</text>
+  </g>
+  <g>
+    <rect class="reject-box" x="790" y="245" width="160" height="58" rx="12" />
+    <text class="reject-text" x="870" y="281">Rejected markers</text>
+  </g>
+</svg>

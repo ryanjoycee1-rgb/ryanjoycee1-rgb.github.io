@@ -4142,3 +4142,35 @@ input, select, textarea {
 		}
 
 	}
+
+/* Compact homepage banner */
+	.home #banner {
+		padding: 4em 0 2.5em;
+	}
+
+	@media screen and (max-width: 1280px) {
+		.home #banner {
+			padding: 3em 0 2.5em;
+			margin-bottom: -4em;
+		}
+	}
+
+	@media screen and (max-width: 980px) {
+		.home #banner {
+			padding: 3em 2em 2.5em;
+			margin-bottom: -2em;
+		}
+	}
+
+	@media screen and (max-width: 736px) {
+		.home #banner {
+			padding: 2.5em 1.5em 2em;
+			margin-bottom: -1em;
+		}
+	}
+
+	.home #banner .byline {
+		color: rgba(255, 255, 255, 0.75);
+		font-size: 1em;
+		margin: -0.35em 0 0;
+	}
