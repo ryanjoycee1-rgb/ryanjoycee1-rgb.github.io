@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-labelledby="title description">
+  <title id="title">Blue ink marker</title>
+  <desc id="description">A blue felt-tip ink marker shown diagonally against a dark blue background.</desc>
+  <defs>
+    <radialGradient id="backdrop" cx="50%" cy="42%" r="70%">
+      <stop offset="0" stop-color="#6076b5" />
+      <stop offset="1" stop-color="#28334f" />
+    </radialGradient>
+    <linearGradient id="barrel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#93e6ff" />
+      <stop offset="0.22" stop-color="#2dc5f2" />
+      <stop offset="0.62" stop-color="#138bc9" />
+      <stop offset="1" stop-color="#07517f" />
+    </linearGradient>
+    <linearGradient id="cap" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#38445b" />
+      <stop offset="0.45" stop-color="#172235" />
+      <stop offset="1" stop-color="#0c1422" />
+    </linearGradient>
+    <filter id="shadow" x="-30%" y="-50%" width="160%" height="220%">
+      <feGaussianBlur stdDeviation="17" />
+    </filter>
+  </defs>
+
+  <rect width="800" height="800" rx="48" fill="url(#backdrop)" />
+  <circle cx="400" cy="400" r="300" fill="none" stroke="#9ab4eb" stroke-opacity="0.12" stroke-width="2" />
+  <circle cx="400" cy="400" r="245" fill="none" stroke="#9ab4eb" stroke-opacity="0.09" stroke-width="2" />
+
+  <ellipse cx="414" cy="454" rx="300" ry="46" fill="#07101e" opacity="0.58" filter="url(#shadow)" />
+
+  <g transform="rotate(-24 400 390)" stroke-linejoin="round">
+    <!-- Marker barrel -->
+    <path d="M190 330 Q190 300 220 300 H550 Q580 300 580 330 V420 Q580 450 550 450 H220 Q190 450 190 420 Z"
+          fill="url(#barrel)" stroke="#b6f0ff" stroke-opacity="0.75" stroke-width="5" />
+    <path d="M220 315 H542" fill="none" stroke="#e1fbff" stroke-opacity="0.55" stroke-width="8" stroke-linecap="round" />
+    <path d="M220 435 H545" fill="none" stroke="#063b63" stroke-opacity="0.55" stroke-width="8" stroke-linecap="round" />
+
+    <!-- Felt tip and tapered nose -->
+    <path d="M190 333 L139 350 Q123 356 123 375 V405 Q123 424 139 430 L190 447 Z"
+          fill="#d5e5ee" stroke="#edfaff" stroke-width="4" />
+    <path d="M139 355 L94 375 L139 405 Z" fill="#142034" stroke="#b6f0ff" stroke-width="3" />
+    <path d="M98 375 L77 381 Q69 384 69 390 Q69 396 77 399 L98 405 Z" fill="#111927" />
+
+    <!-- Rear end and cap clip -->
+    <path d="M550 301 H620 Q652 301 652 333 V417 Q652 449 620 449 H550 Z"
+          fill="url(#cap)" stroke="#74839a" stroke-width="4" />
+    <path d="M570 310 V440 M587 310 V440" stroke="#9eacc1" stroke-opacity="0.7" stroke-width="5" />
+    <path d="M598 305 Q615 272 651 286 L664 296 Q670 301 665 308 L652 319 Q637 302 615 322 Z"
+          fill="#202c41" stroke="#9eacc1" stroke-width="4" />
+
+    <!-- Product label -->
+    <rect x="257" y="346" width="204" height="58" rx="8" fill="#f2fbff" opacity="0.95" />
+    <text x="359" y="371" text-anchor="middle" fill="#164c70" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="3">INK MARKER</text>
+    <path d="M293 385 H425" stroke="#24a8d7" stroke-width="4" stroke-linecap="round" />
+  </g>
+
+  <text x="400" y="710" text-anchor="middle" fill="#e6efff" font-family="Arial, sans-serif" font-size="18" letter-spacing="5" opacity="0.72">PRODUCTION LINE</text>
+</svg>
