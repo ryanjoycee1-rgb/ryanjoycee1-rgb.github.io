@@ -7,15 +7,28 @@
       <stop offset="1" stop-color="#28334f" />
     </radialGradient>
     <linearGradient id="barrel" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#93e6ff" />
-      <stop offset="0.22" stop-color="#2dc5f2" />
-      <stop offset="0.62" stop-color="#138bc9" />
-      <stop offset="1" stop-color="#07517f" />
+      <stop offset="0" stop-color="#c4f6ff" />
+      <stop offset="0.09" stop-color="#54d4f7" />
+      <stop offset="0.24" stop-color="#23b6e8" />
+      <stop offset="0.48" stop-color="#118bc8" />
+      <stop offset="0.78" stop-color="#0871ad" />
+      <stop offset="1" stop-color="#06456f" />
     </linearGradient>
     <linearGradient id="cap" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0" stop-color="#38445b" />
-      <stop offset="0.45" stop-color="#172235" />
-      <stop offset="1" stop-color="#0c1422" />
+      <stop offset="0" stop-color="#66738a" />
+      <stop offset="0.12" stop-color="#354258" />
+      <stop offset="0.48" stop-color="#182337" />
+      <stop offset="0.86" stop-color="#101a2b" />
+      <stop offset="1" stop-color="#36445a" />
+    </linearGradient>
+    <linearGradient id="nose" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f5fbff" />
+      <stop offset="0.5" stop-color="#c3d5e0" />
+      <stop offset="1" stop-color="#71899a" />
+    </linearGradient>
+    <linearGradient id="label" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" />
+      <stop offset="1" stop-color="#dcecf2" />
     </linearGradient>
     <filter id="shadow" x="-30%" y="-50%" width="160%" height="220%">
       <feGaussianBlur stdDeviation="17" />
@@ -31,27 +44,42 @@
   <g transform="rotate(-24 400 390)" stroke-linejoin="round">
     <!-- Marker barrel -->
     <path d="M190 330 Q190 300 220 300 H550 Q580 300 580 330 V420 Q580 450 550 450 H220 Q190 450 190 420 Z"
-          fill="url(#barrel)" stroke="#b6f0ff" stroke-opacity="0.75" stroke-width="5" />
-    <path d="M220 315 H542" fill="none" stroke="#e1fbff" stroke-opacity="0.55" stroke-width="8" stroke-linecap="round" />
-    <path d="M220 435 H545" fill="none" stroke="#063b63" stroke-opacity="0.55" stroke-width="8" stroke-linecap="round" />
+          fill="url(#barrel)" stroke="#b6f0ff" stroke-opacity="0.58" stroke-width="4" />
+    <path d="M220 311 H543" fill="none" stroke="#f1fdff" stroke-opacity="0.62" stroke-width="5" stroke-linecap="round" />
+    <path d="M224 321 H536" fill="none" stroke="#b9efff" stroke-opacity="0.22" stroke-width="3" stroke-linecap="round" />
+    <path d="M220 439 H545" fill="none" stroke="#032e50" stroke-opacity="0.58" stroke-width="6" stroke-linecap="round" />
+    <path d="M213 328 V420" fill="none" stroke="#e2faff" stroke-opacity="0.42" stroke-width="3" />
+
+    <!-- Molded shoulder and fine barrel seam -->
+    <path d="M184 337 Q190 330 198 331 V419 Q190 420 184 413 Z" fill="#d9f6fc" stroke="#739bab" stroke-width="3" />
+    <path d="M199 331 V419" stroke="#567d90" stroke-width="3" />
+    <path d="M548 303 V447" stroke="#064a76" stroke-opacity="0.7" stroke-width="4" />
 
     <!-- Felt tip and tapered nose -->
     <path d="M190 333 L139 350 Q123 356 123 375 V405 Q123 424 139 430 L190 447 Z"
-          fill="#d5e5ee" stroke="#edfaff" stroke-width="4" />
-    <path d="M139 355 L94 375 L139 405 Z" fill="#142034" stroke="#b6f0ff" stroke-width="3" />
-    <path d="M98 375 L77 381 Q69 384 69 390 Q69 396 77 399 L98 405 Z" fill="#111927" />
+          fill="url(#nose)" stroke="#edfaff" stroke-opacity="0.85" stroke-width="3" />
+    <path d="M139 356 L95 375 L139 405 Z" fill="#19283a" stroke="#9db7c7" stroke-width="3" />
+    <path d="M134 359 L107 371 M134 402 L107 409" stroke="#eef9ff" stroke-opacity="0.5" stroke-width="3" />
+    <path d="M99 375 L77 381 Q69 384 69 390 Q69 396 77 399 L99 405 Z" fill="#101827" stroke="#6e8a9b" stroke-width="2" />
+    <path d="M75 390 L98 390" stroke="#d7effb" stroke-opacity="0.55" stroke-width="2" />
 
     <!-- Rear end and cap clip -->
     <path d="M550 301 H620 Q652 301 652 333 V417 Q652 449 620 449 H550 Z"
-          fill="url(#cap)" stroke="#74839a" stroke-width="4" />
-    <path d="M570 310 V440 M587 310 V440" stroke="#9eacc1" stroke-opacity="0.7" stroke-width="5" />
-    <path d="M598 305 Q615 272 651 286 L664 296 Q670 301 665 308 L652 319 Q637 302 615 322 Z"
-          fill="#202c41" stroke="#9eacc1" stroke-width="4" />
+          fill="url(#cap)" stroke="#8390a3" stroke-width="4" />
+    <path d="M557 306 V444" stroke="#b5c3d2" stroke-opacity="0.72" stroke-width="3" />
+    <path d="M570 310 V440 M587 310 V440" stroke="#a8b7c9" stroke-opacity="0.52" stroke-width="4" />
+    <path d="M600 313 V437" stroke="#080f1c" stroke-opacity="0.6" stroke-width="4" />
+    <path d="M606 307 Q621 276 651 287 L664 296 Q670 301 665 308 L652 319 Q638 303 615 322 Z"
+          fill="#202c41" stroke="#a6b3c5" stroke-width="4" />
+    <path d="M615 305 Q632 286 650 293" fill="none" stroke="#d3deeb" stroke-opacity="0.55" stroke-width="3" stroke-linecap="round" />
+    <path d="M652 319 L652 430" stroke="#070e19" stroke-opacity="0.65" stroke-width="4" />
 
     <!-- Product label -->
-    <rect x="257" y="346" width="204" height="58" rx="8" fill="#f2fbff" opacity="0.95" />
-    <text x="359" y="371" text-anchor="middle" fill="#164c70" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="3">INK MARKER</text>
-    <path d="M293 385 H425" stroke="#24a8d7" stroke-width="4" stroke-linecap="round" />
+    <rect x="257" y="346" width="204" height="58" rx="8" fill="url(#label)" stroke="#e8faff" stroke-width="2" />
+    <circle cx="276" cy="375" r="8" fill="#1199ca" />
+    <circle cx="276" cy="375" r="3" fill="#e8fbff" />
+    <text x="365" y="372" text-anchor="middle" fill="#164c70" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="2.5">INK MARKER</text>
+    <path d="M303 386 H427" stroke="#24a8d7" stroke-width="3" stroke-linecap="round" />
   </g>
 
   <text x="400" y="710" text-anchor="middle" fill="#e6efff" font-family="Arial, sans-serif" font-size="18" letter-spacing="5" opacity="0.72">PRODUCTION LINE</text>
